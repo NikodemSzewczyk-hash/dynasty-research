@@ -1,11 +1,11 @@
 {
-  "candidate_total": 98479,
+  "candidate_total": 98487,
   "cross_provider_duplicate_dois": 55,
-  "date": "2026-11-23",
-  "end_date": "2026-11-23",
+  "date": "2026-11-30",
+  "end_date": "2026-11-30",
   "errors": [],
-  "fetched": 1604,
-  "new_candidates": 73,
+  "fetched": 1597,
+  "new_candidates": 8,
   "per_source": [
     {
       "adapter": "crossref_journal",
@@ -20,21 +20,21 @@
     {
       "adapter": "crossref_journal",
       "coverage": 1.0,
-      "fetched": 8,
-      "new": 1,
+      "fetched": 12,
+      "new": 4,
       "possibly_truncated": false,
-      "provider_records_available": 8,
-      "provider_records_read": 8,
+      "provider_records_available": 12,
+      "provider_records_read": 12,
       "source_id": "journal:quarterly-journal-of-economics"
     },
     {
       "adapter": "crossref_journal",
       "coverage": 1.0,
-      "fetched": 24,
-      "new": 4,
+      "fetched": 27,
+      "new": 0,
       "possibly_truncated": false,
-      "provider_records_available": 24,
-      "provider_records_read": 24,
+      "provider_records_available": 27,
+      "provider_records_read": 27,
       "source_id": "journal:journal-of-political-economy"
     },
     {
@@ -50,11 +50,11 @@
     {
       "adapter": "crossref_journal",
       "coverage": 1.0,
-      "fetched": 19,
-      "new": 4,
+      "fetched": 20,
+      "new": 3,
       "possibly_truncated": false,
-      "provider_records_available": 19,
-      "provider_records_read": 19,
+      "provider_records_available": 20,
+      "provider_records_read": 20,
       "source_id": "journal:review-of-economic-studies"
     },
     {
@@ -90,28 +90,28 @@
     {
       "adapter": "crossref_journal",
       "coverage": 1.0,
-      "fetched": 28,
-      "new": 10,
+      "fetched": 17,
+      "new": 0,
       "possibly_truncated": false,
-      "provider_records_available": 28,
-      "provider_records_read": 28,
+      "provider_records_available": 17,
+      "provider_records_read": 17,
       "source_id": "journal:journal-of-labor-economics"
     },
     {
       "adapter": "crossref_journal",
       "coverage": 1.0,
-      "fetched": 6,
-      "new": 0,
+      "fetched": 5,
+      "new": 1,
       "possibly_truncated": false,
-      "provider_records_available": 6,
-      "provider_records_read": 6,
+      "provider_records_available": 5,
+      "provider_records_read": 5,
       "source_id": "journal:journal-of-human-resources"
     },
     {
       "adapter": "crossref_prefix",
       "coverage": 1.0,
       "fetched": 52,
-      "new": 31,
+      "new": 0,
       "possibly_truncated": false,
       "provider_records_available": 52,
       "provider_records_read": 52,
@@ -133,7 +133,7 @@
       "coverage": 1.0,
       "fetched": 757,
       "files_read": 2,
-      "new": 22,
+      "new": 0,
       "possibly_truncated": false,
       "provider_records_available": 757,
       "provider_records_read": 757,
@@ -142,8 +142,8 @@
     {
       "adapter": "crossref_prefix",
       "coverage": 1.0,
-      "fetched": 9,
-      "new": 1,
+      "fetched": 7,
+      "new": 0,
       "possibly_truncated": false,
       "provider_records_available": 37,
       "provider_records_read": 37,
@@ -192,11 +192,11 @@
     {
       "adapter": "openalex_author",
       "coverage": 1.0,
-      "fetched": 2,
+      "fetched": 1,
       "new": 0,
       "possibly_truncated": false,
-      "provider_records_available": 2,
-      "provider_records_read": 2,
+      "provider_records_available": 1,
+      "provider_records_read": 1,
       "source_id": "researcher:kjell-g-salvanes"
     },
     {
@@ -255,6 +255,6 @@
   "sources_at_cap": 0,
   "sources_failed": 0,
   "sources_succeeded": 24,
-  "sqlite_candidate_rows": 98479,
-  "start_date": "2026-10-02"
+  "sqlite_candidate_rows": 98487,
+  "start_date": "2026-10-09"
 }
