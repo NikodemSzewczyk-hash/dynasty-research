@@ -1,27 +1,27 @@
 {
-  "candidate_total": 98487,
+  "candidate_total": 98539,
   "cross_provider_duplicate_dois": 55,
-  "date": "2026-11-30",
-  "end_date": "2026-11-30",
+  "date": "2026-12-07",
+  "end_date": "2026-12-07",
   "errors": [],
-  "fetched": 1597,
-  "new_candidates": 8,
+  "fetched": 1621,
+  "new_candidates": 52,
   "per_source": [
     {
       "adapter": "crossref_journal",
       "coverage": 1.0,
-      "fetched": 11,
-      "new": 0,
+      "fetched": 25,
+      "new": 14,
       "possibly_truncated": false,
-      "provider_records_available": 11,
-      "provider_records_read": 11,
+      "provider_records_available": 25,
+      "provider_records_read": 25,
       "source_id": "journal:american-economic-review"
     },
     {
       "adapter": "crossref_journal",
       "coverage": 1.0,
       "fetched": 12,
-      "new": 4,
+      "new": 0,
       "possibly_truncated": false,
       "provider_records_available": 12,
       "provider_records_read": 12,
@@ -30,11 +30,11 @@
     {
       "adapter": "crossref_journal",
       "coverage": 1.0,
-      "fetched": 27,
-      "new": 0,
+      "fetched": 24,
+      "new": 2,
       "possibly_truncated": false,
-      "provider_records_available": 27,
-      "provider_records_read": 27,
+      "provider_records_available": 24,
+      "provider_records_read": 24,
       "source_id": "journal:journal-of-political-economy"
     },
     {
@@ -51,7 +51,7 @@
       "adapter": "crossref_journal",
       "coverage": 1.0,
       "fetched": 20,
-      "new": 3,
+      "new": 2,
       "possibly_truncated": false,
       "provider_records_available": 20,
       "provider_records_read": 20,
@@ -80,11 +80,11 @@
     {
       "adapter": "crossref_journal",
       "coverage": 1.0,
-      "fetched": 51,
+      "fetched": 30,
       "new": 0,
       "possibly_truncated": false,
-      "provider_records_available": 51,
-      "provider_records_read": 51,
+      "provider_records_available": 30,
+      "provider_records_read": 30,
       "source_id": "journal:review-of-economics-and-statistics"
     },
     {
@@ -101,7 +101,7 @@
       "adapter": "crossref_journal",
       "coverage": 1.0,
       "fetched": 5,
-      "new": 1,
+      "new": 0,
       "possibly_truncated": false,
       "provider_records_available": 5,
       "provider_records_read": 5,
@@ -131,22 +131,22 @@
     {
       "adapter": "repec_redif",
       "coverage": 1.0,
-      "fetched": 757,
+      "fetched": 788,
       "files_read": 2,
-      "new": 0,
+      "new": 31,
       "possibly_truncated": false,
-      "provider_records_available": 757,
-      "provider_records_read": 757,
+      "provider_records_available": 788,
+      "provider_records_read": 788,
       "source_id": "working_paper_series:iza-discussion-papers"
     },
     {
       "adapter": "crossref_prefix",
       "coverage": 1.0,
-      "fetched": 7,
-      "new": 0,
+      "fetched": 8,
+      "new": 1,
       "possibly_truncated": false,
-      "provider_records_available": 37,
-      "provider_records_read": 37,
+      "provider_records_available": 31,
+      "provider_records_read": 31,
       "source_id": "working_paper_series:ifs-working-papers"
     },
     {
@@ -202,11 +202,11 @@
     {
       "adapter": "openalex_author",
       "coverage": 1.0,
-      "fetched": 1,
-      "new": 0,
+      "fetched": 3,
+      "new": 2,
       "possibly_truncated": false,
-      "provider_records_available": 1,
-      "provider_records_read": 1,
+      "provider_records_available": 3,
+      "provider_records_read": 3,
       "source_id": "researcher:magne-mogstad"
     },
     {
@@ -255,6 +255,6 @@
   "sources_at_cap": 0,
   "sources_failed": 0,
   "sources_succeeded": 24,
-  "sqlite_candidate_rows": 98487,
-  "start_date": "2026-10-09"
+  "sqlite_candidate_rows": 98539,
+  "start_date": "2026-10-16"
 }

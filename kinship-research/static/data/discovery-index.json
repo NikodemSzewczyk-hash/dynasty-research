@@ -9747,6 +9747,32 @@
     "version_count": 2
   },
   {
+    "id": "repec:RePEc:iza:izadps:dp19118",
+    "title": "Like Parent, Like Child? Intergenerational Occupational Persistence in 31 Countries",
+    "authors": [
+      "Borgonovi, Francesca",
+      "Paccagnella, Marco",
+      "Varsik, Samo"
+    ],
+    "year": 2026,
+    "source": "IZA Discussion Papers",
+    "doi": null,
+    "url": "https://ideas.repec.org/p/iza/izadps/dp19118.html",
+    "provider": "repec",
+    "review_status": "pending",
+    "evidence_level": "metadata_only",
+    "collection": "pilot23",
+    "topics": [
+      "Intergenerational mobility"
+    ],
+    "source_ids": [
+      "working_paper_series:iza-discussion-papers"
+    ],
+    "score": 14,
+    "match_type": "none",
+    "kind": "working_paper"
+  },
+  {
     "id": "crossref:10.3386/w35456",
     "title": "Long-Run Intergenerational Effects of Social Security",
     "authors": [
